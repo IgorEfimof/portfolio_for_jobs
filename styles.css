@@ -63,3 +63,18 @@ footer{max-width:1220px;margin:auto;padding:24px 30px 30px;border-top:1px solid 
 .game-feature-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 @media(max-width:850px){.game-feature-panel{grid-template-columns:1fr;padding:34px}.game-feature-art{height:320px}}
 @media(max-width:620px){.game-feature{padding-top:34px}.game-feature-panel{padding:27px 20px;gap:22px}.game-feature-art{height:270px}.game-feature-copy h2{font-size:34px}}
+
+/* AstroVita — astrology software showcase */
+.visual-astrovita{height:205px;background:radial-gradient(circle at 50% 48%,rgba(98,205,185,.24),transparent 54%),linear-gradient(135deg,#102b30,#172b3b);color:#eaf7f3;isolation:isolate}
+.astro-visual-glow{position:absolute;width:270px;height:270px;border-radius:50%;background:#56c5b322;filter:blur(20px)}
+.astro-visual-top{position:absolute;top:17px;left:22px;right:22px;display:flex;justify-content:space-between;align-items:center;color:#a8e1d4;font-size:8px;letter-spacing:2px;font-weight:800}
+.astro-visual-top span:last-child{font-size:7px;letter-spacing:1.2px;color:#7eaaa5}
+.astro-visual-wheel{position:relative;width:168px;height:168px;z-index:1;filter:drop-shadow(0 10px 24px #06171b88)}
+.astro-visual-wheel svg{width:100%;height:100%;display:block}
+.astro-visual-caption{position:absolute;bottom:15px;left:22px;display:flex;flex-direction:column;gap:3px;z-index:2}
+.astro-visual-caption b{font:700 11px var(--display);color:#e6fff7}
+.astro-visual-caption span{font-size:8px;color:#91c5ba}
+.astro-visual-orbit{position:absolute;border:1px solid #78cdbb33;border-radius:50%;pointer-events:none}
+.astro-visual-orbit.orbit-one{width:220px;height:220px;transform:rotate(28deg) scaleY(.55)}
+.astro-visual-orbit.orbit-two{width:270px;height:270px;transform:rotate(-35deg) scaleY(.48)}
+@media(max-width:620px){.visual-astrovita{height:190px}.astro-visual-wheel{width:155px;height:155px}}
